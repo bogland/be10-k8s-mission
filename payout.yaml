@@ -6,6 +6,8 @@ metadata:
     app: payout
 spec:
   replicas: 1
+  strategy:
+    type: Recreate # 옛 Pod를 모두 내린 뒤에 새 Pod를 띄운다
   selector:
     matchLabels:
       app: payout
